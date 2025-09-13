@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+}
+
+.header {
+  background: #28a745;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.container {
+  padding: 2rem;
+}
+
+.form input, .form button {
+  margin: 8px;
+  padding: 8px;
+}
+
+.card {
+  background: #fff;
+  padding: 1rem;
+  margin-top: 1rem;
+  border-radius: 8px;
+}
+
+footer {
+  text-align: center;
+  margin: 2rem 0;
+}
